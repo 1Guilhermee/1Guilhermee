@@ -18,7 +18,7 @@ I'm a Computer Science student at Universidade Vila Velha (UVV), Brazil, focused
 
 ## Technologies
 
-![HTML5](https://img.shields.io/badge/HTML5-0B1510?style=flat-square&logo=html5&logoColor=39FF88) ![CSS3](https://img.shields.io/badge/CSS3-0B1510?style=flat-square&logo=css3&logoColor=39FF88) ![JavaScript](https://img.shields.io/badge/JavaScript-0B1510?style=flat-square&logo=javascript&logoColor=39FF88) ![Java](https://img.shields.io/badge/Java-0B1510?style=flat-square&logo=openjdk&logoColor=39FF88) ![MySQL](https://img.shields.io/badge/MySQL-0B1510?style=flat-square&logo=mysql&logoColor=39FF88) ![Git](https://img.shields.io/badge/Git-0B1510?style=flat-square&logo=git&logoColor=39FF88)
+![HTML5](https://img.shields.io/badge/HTML5-0B1510?style=flat-square&logo=html5&logoColor=39FF88) ![CSS3](https://img.shields.io/badge/CSS3-0B1510?style=flat-square&logo=css3&logoColor=39FF88) ![JavaScript](https://img.shields.io/badge/JavaScript-0B1510?style=flat-square&logo=javascript&logoColor=39FF88) ![Java](https://img.shields.io/badge/Java-0B1510?style=flat-square&logo=openjdk&logoColor=39FF88) ![MySQL](https://img.shields.io/badge/MySQL-0B1510?style=flat-square&logo=mysql&logoColor=39FF88) ![Git](https://img.shields.io/badge/Git-0B1510?style=flat-square&logo=git&logoColor=39FF88) ![Supabase](https://img.shields.io/badge/Supabase-0B1510?style=flat-square&logo=supabase&logoColor=39FF88) ![React](https://img.shields.io/badge/React-0B1510?style=flat-square&logo=react&logoColor=39FF88) ![Three.js](https://img.shields.io/badge/Three.js-0B1510?style=flat-square&logo=threedotjs&logoColor=39FF88)
 
 ## Selected projects
 
