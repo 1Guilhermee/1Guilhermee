@@ -1,3 +1,5 @@
+**🇺🇸 English** · [🇧🇷 Português (Brasil)](https://github.com/1Guilhermee/1Guilhermee/blob/main/README.pt-BR.md)
+
 <div align="center">
 
 # Guilherme Langa
